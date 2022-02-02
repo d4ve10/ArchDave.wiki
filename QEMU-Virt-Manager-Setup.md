@@ -15,3 +15,18 @@ Check the status of the service, there shouldn't be any errors
 ```bash
 sudo systemctl status libvirtd.service
 ```
+## Network Setup
+See if the network is active
+```bash
+sudo virsh net-list --all
+```
+If it's inactive, start the network
+```bash
+sudo virsh net-start default
+```
+Start the network on boot
+```bash
+sudo virsh net-autostart default
+```
+
+
